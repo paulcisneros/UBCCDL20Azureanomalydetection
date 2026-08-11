@@ -21,4 +21,4 @@ pylint==3.3.7
 bandit==1.8.5
 pydocstringformatter==0.7.5
 tox==4.28.4
-codespell==2.4.1
+codespell==2.4.3
